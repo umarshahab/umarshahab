@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/banner.svg" alt="Umar Shahab | Developer | AI Enthusiast | Creative Technologist"/>
+<img width="100%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/banner.svg" alt="Umar Shahab | Developer | AI Enthusiast | Creative Technologist"/>
 
 # Hey, I'm Umar Shahab!
 
@@ -23,11 +23,11 @@
   <img src="https://komarev.com/ghpvc/?username=umarshahab&style=for-the-badge&color=1FAA59&label=PROFILE+VIEWS"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/marquee.svg" width="100%" alt="Python, JavaScript, Java, Kotlin, React, Django, Flask, Laravel, TensorFlow, PyTorch, Blender, Android"/>
+<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/marquee.svg" width="100%" alt="Python, JavaScript, Java, Kotlin, React, Django, Flask, Laravel, TensorFlow, PyTorch, Blender, Android"/>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/divider.svg" width="100%" alt=""/>
 
 ## About Me
 
@@ -47,7 +47,7 @@ I enjoy experimenting with new technologies, building practical projects, and co
 
 > "Code with purpose, create with curiosity, and keep building."
 
-<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -98,7 +98,7 @@ I enjoy experimenting with new technologies, building practical projects, and co
 
 </div>
 
-<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -176,7 +176,7 @@ An academic multimedia project exploring the diplomatic relationship between the
 
 </div>
 
-<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -204,7 +204,7 @@ An academic multimedia project exploring the diplomatic relationship between the
 
 </div>
 
-<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -270,7 +270,7 @@ Creative digital experiences
 
 </div>
 
-<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -288,6 +288,6 @@ I'm always interested in exploring new technologies, exchanging ideas, collabora
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=A6FF9E&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by!;Let's+build+something+awesome." alt="Thanks for stopping by! Let's build something awesome."/>
 </a>
 
-<img width="100%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/assets/footer.svg" alt=""/>
+<img width="100%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/footer.svg" alt=""/>
 
 </div>
