@@ -55,45 +55,13 @@ I enjoy experimenting with new technologies, building practical projects, and co
 
 *Technologies and tools I work with and explore.*
 
-### Programming Languages
-
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,java,kotlin,html,css,php,cs"/>
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind"/>
-</p>
-
-### Backend Development & Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,flask,laravel,supabase,postgres"/>
-</p>
-
-### Artificial Intelligence, Machine Learning & NLP
-
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch"/>
+  <img src="https://skillicons.dev/icons?i=python,js,java,kotlin,html,css,php,cs,react,vite,tailwind,django,flask,laravel,supabase,postgres,sklearn,tensorflow,pytorch,android,blender,vscode,git,github,postman&perline=13"/>
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=ffffff"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=ffffff"/>
-</p>
-
-### Mobile & Creative Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=android,kotlin,blender"/>
-</p>
-
-### Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman"/>
 </p>
 
 </div>
@@ -182,9 +150,13 @@ An academic multimedia project exploring the diplomatic relationship between the
 
 ## GitHub Analytics
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=umarshahab&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=0B1A10&title_color=3DDC84&icon_color=E8C36A&text_color=CFE8D5&ring_color=3DDC84" alt="GitHub Statistics"/>
+<img width="100%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/profile-summary-card-output/merko/0-profile-details.svg" alt="GitHub Profile Details"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarshahab&layout=compact&hide_border=true&langs_count=8&bg_color=0B1A10&title_color=3DDC84&text_color=CFE8D5" alt="Most Used Languages"/>
+<img width="49%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/profile-summary-card-output/merko/3-stats.svg" alt="GitHub Statistics"/>
+<img width="49%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/profile-summary-card-output/merko/2-most-commit-language.svg" alt="Most Used Languages"/>
+
+<img width="49%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/profile-summary-card-output/merko/1-repos-per-language.svg" alt="Repositories per Language"/>
+<img width="49%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/profile-summary-card-output/merko/4-productive-time.svg" alt="Productive Time"/>
 
 <br/>
 
@@ -192,15 +164,7 @@ An academic multimedia project exploring the diplomatic relationship between the
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=umarshahab&bg_color=0B1A10&hide_border=true&area=true&color=A6FF9E&line=3DDC84&point=E8C36A&area_color=3DDC84" alt="Contribution Activity Graph"/>
-
-<br/>
-
 <img width="100%" src="https://raw.githubusercontent.com/umarshahab/umarshahab/output/github-snake-dark.svg" alt="Contribution Snake"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=umarshahab&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub Trophies"/>
 
 </div>
 
