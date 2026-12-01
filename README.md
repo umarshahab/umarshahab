@@ -6,11 +6,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00D4FF&height=230&section=header&text=UMAR%20SHAHAB&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20CREATIVE%20TECHNOLOGIST&descAlignY=60&descSize=14"/>
 
-# Hey, I'm Umar Shahab! 👋
+# Hey, I'm Umar Shahab!
 
 <a href="https://github.com/umarshahab">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=2575FC&center=true&vCenter=true&width=760&lines=Informatics+Engineering+Student+%7C+Developer+%7C+Tech+Enthusiast;Building+ideas+into+digital+experiences+through+code%2C+data%2C+and+creativity." alt="Informatics Engineering Student | Developer | Tech Enthusiast"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=2575FC&center=true&vCenter=true&width=900&height=40&lines=Informatics+Engineering+Student+%7C+Developer+%7C+Tech+Enthusiast" alt="Informatics Engineering Student | Developer | Tech Enthusiast"/>
 </a>
+
+*Building ideas into digital experiences through code, data, and creativity.*
 
 <br/><br/>
 
@@ -25,7 +27,7 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-## 👨‍💻 About Me
+## About Me
 
 I'm an **Informatics Engineering student at Politeknik Caltex Riau**, interested in developing technology-driven solutions and exploring different areas of software development.
 
@@ -33,13 +35,13 @@ My interests span across web development, backend engineering, artificial intell
 
 I enjoy experimenting with new technologies, building practical projects, and continuously improving my development skills.
 
-- 🎓 Informatics Engineering Student at Politeknik Caltex Riau
-- 🌐 Interested in Web Development and Backend Engineering
-- 🤖 Exploring Artificial Intelligence, Machine Learning, and NLP
-- 📱 Exploring Mobile Development with Kotlin and Java
-- 🎨 Interested in UI/UX Design and Multimedia
-- 🌱 Always learning, building, and experimenting
-- 📍 Indonesia
+- Informatics Engineering Student at Politeknik Caltex Riau
+- Interested in Web Development and Backend Engineering
+- Exploring Artificial Intelligence, Machine Learning, and NLP
+- Exploring Mobile Development with Kotlin and Java
+- Interested in UI/UX Design and Multimedia
+- Always learning, building, and experimenting
+- Indonesia
 
 > "Code with purpose, create with curiosity, and keep building."
 
@@ -47,29 +49,29 @@ I enjoy experimenting with new technologies, building practical projects, and co
 
 <div align="center">
 
-## ⚡ Tech Stack & Technologies
+## Tech Stack & Technologies
 
 *Technologies and tools I work with and explore.*
 
-### 💻 Programming Languages
+### Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,java,kotlin,html,css,php,cs"/>
 </p>
 
-### 🎨 Frontend Development
+### Frontend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind"/>
 </p>
 
-### ⚙️ Backend Development & Database
+### Backend Development & Database
 
 <p>
   <img src="https://skillicons.dev/icons?i=django,flask,laravel,supabase,postgres"/>
 </p>
 
-### 🤖 Artificial Intelligence, Machine Learning & NLP
+### Artificial Intelligence, Machine Learning & NLP
 
 <p>
   <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch"/>
@@ -80,13 +82,13 @@ I enjoy experimenting with new technologies, building practical projects, and co
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=ffffff"/>
 </p>
 
-### 📱 Mobile & Creative Development
+### Mobile & Creative Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=android,kotlin,blender"/>
 </p>
 
-### 🧰 Development Tools
+### Development Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,postman"/>
@@ -98,7 +100,7 @@ I enjoy experimenting with new technologies, building practical projects, and co
 
 <div align="center">
 
-## 🚀 Featured Projects
+## Featured Projects
 
 *Some projects I've worked on and explored.*
 
@@ -106,7 +108,7 @@ I enjoy experimenting with new technologies, building practical projects, and co
 <tr>
 <td width="50%" align="center" valign="top">
 
-### 🌐 Portal PEMDI Dumai
+### Portal PEMDI Dumai
 
 A modern React-based portal and evaluation interface designed to present digital government transformation information.
 
@@ -121,7 +123,7 @@ A modern React-based portal and evaluation interface designed to present digital
 </td>
 <td width="50%" align="center" valign="top">
 
-### 📊 SITUAH
+### SITUAH
 
 A regional data management and analytics platform focused on data processing, visualization, statistical analysis, and predictive insights.
 
@@ -140,7 +142,7 @@ A regional data management and analytics platform focused on data processing, vi
 <tr>
 <td width="50%" align="center" valign="top">
 
-### 🤖 ReviewGuard
+### ReviewGuard
 
 An NLP-based marketplace review classification project that identifies fake and original reviews using machine learning techniques.
 
@@ -156,7 +158,7 @@ An NLP-based marketplace review classification project that identifies fake and 
 </td>
 <td width="50%" align="center" valign="top">
 
-### 🎬 3D Historical Animation
+### 3D Historical Animation
 
 An academic multimedia project exploring the diplomatic relationship between the Siak Sultanate and the Netherlands through 3D animation.
 
@@ -176,7 +178,7 @@ An academic multimedia project exploring the diplomatic relationship between the
 
 <div align="center">
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=umarshahab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
 
@@ -200,13 +202,13 @@ An academic multimedia project exploring the diplomatic relationship between the
 
 <div align="center">
 
-## 🎯 Currently Exploring
+## Currently Exploring
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
 
-### 🌐 Web & Backend
+### Web & Backend
 
 Modern React applications
 
@@ -219,7 +221,7 @@ Laravel and Django
 </td>
 <td width="50%" align="center" valign="top">
 
-### 🤖 AI & Data
+### AI & Data
 
 Machine Learning
 
@@ -235,7 +237,7 @@ Data analysis and visualization
 <tr>
 <td width="50%" align="center" valign="top">
 
-### 📱 Mobile Development
+### Mobile Development
 
 Kotlin and Java
 
@@ -246,7 +248,7 @@ Mobile application concepts
 </td>
 <td width="50%" align="center" valign="top">
 
-### 🎨 Creative Technology
+### Creative Technology
 
 UI/UX exploration
 
@@ -266,7 +268,7 @@ Creative digital experiences
 
 <div align="center">
 
-## 🤝 Let's Connect!
+## Let's Connect!
 
 I'm always interested in exploring new technologies, exchanging ideas, collaborating on projects, and learning from other developers.
 
@@ -277,7 +279,7 @@ I'm always interested in exploring new technologies, exchanging ideas, collabora
 <br/><br/>
 
 <a href="https://github.com/umarshahab">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=00D4FF&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by!;Let's+build+something+awesome.+%F0%9F%9A%80" alt="Thanks for stopping by! Let's build something awesome."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=00D4FF&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by!;Let's+build+something+awesome." alt="Thanks for stopping by! Let's build something awesome."/>
 </a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:2575FC,100:6A11CB&height=130&section=footer"/>
