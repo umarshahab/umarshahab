@@ -8,9 +8,11 @@
 
 # Hey, I'm Umar Shahab! 👋
 
-### Informatics Engineering Student | Developer | Tech Enthusiast
+<a href="https://github.com/umarshahab">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=2575FC&center=true&vCenter=true&width=760&lines=Informatics+Engineering+Student+%7C+Developer+%7C+Tech+Enthusiast;Building+ideas+into+digital+experiences+through+code%2C+data%2C+and+creativity." alt="Informatics Engineering Student | Developer | Tech Enthusiast"/>
+</a>
 
-*Building ideas into digital experiences through code, data, and creativity.*
+<br/><br/>
 
 <p>
   <a href="https://github.com/umarshahab">
@@ -21,7 +23,7 @@
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 ## 👨‍💻 About Me
 
@@ -41,7 +43,7 @@ I enjoy experimenting with new technologies, building practical projects, and co
 
 > "Code with purpose, create with curiosity, and keep building."
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <div align="center">
 
@@ -92,7 +94,7 @@ I enjoy experimenting with new technologies, building practical projects, and co
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <div align="center">
 
@@ -110,7 +112,9 @@ A modern React-based portal and evaluation interface designed to present digital
 
 **Technologies**
 
-React · JavaScript · Tailwind CSS
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=ffffff"/>
 
 [**View Repository →**](https://github.com/umarshahab/Portal-SPBE-)
 
@@ -123,7 +127,10 @@ A regional data management and analytics platform focused on data processing, vi
 
 **Technologies**
 
-Python · Django · REST API · Supabase
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/REST_API-6A11CB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=ffffff"/>
 
 [**Explore Repositories →**](https://github.com/umarshahab?tab=repositories)
 
@@ -139,7 +146,10 @@ An NLP-based marketplace review classification project that identifies fake and 
 
 **Technologies**
 
-Python · Flask · TF-IDF · Logistic Regression
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/TF--IDF-2575FC?style=flat-square"/>
+<img src="https://img.shields.io/badge/Logistic_Regression-6A11CB?style=flat-square"/>
 
 [**Explore Repositories →**](https://github.com/umarshahab?tab=repositories)
 
@@ -152,7 +162,9 @@ An academic multimedia project exploring the diplomatic relationship between the
 
 **Tools**
 
-Blender · CapCut · Audacity
+<img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=capcut&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/Audacity-0000CC?style=flat-square&logo=audacity&logoColor=ffffff"/>
 
 </td>
 </tr>
@@ -160,7 +172,7 @@ Blender · CapCut · Audacity
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <div align="center">
 
@@ -174,9 +186,17 @@ Blender · CapCut · Audacity
 
 <img width="85%" src="https://streak-stats.demolab.com?user=umarshahab&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=umarshahab&theme=tokyo-night&hide_border=true&area=true&color=2575FC&line=6A11CB&point=00D4FF" alt="Contribution Activity Graph"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=umarshahab&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub Trophies"/>
+
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <div align="center">
 
@@ -242,7 +262,7 @@ Creative digital experiences
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <div align="center">
 
@@ -256,7 +276,9 @@ I'm always interested in exploring new technologies, exchanging ideas, collabora
 
 <br/><br/>
 
-**Thanks for stopping by! Let's build something awesome. 🚀**
+<a href="https://github.com/umarshahab">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=00D4FF&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by!;Let's+build+something+awesome.+%F0%9F%9A%80" alt="Thanks for stopping by! Let's build something awesome."/>
+</a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:2575FC,100:6A11CB&height=130&section=footer"/>
 
