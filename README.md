@@ -1,3 +1,4 @@
+
 <!-- ═══════════════════════════════════════════════════════ -->
 <!--                 UMAR SHAHAB | PROFILE                  -->
 <!-- ═══════════════════════════════════════════════════════ -->
@@ -23,7 +24,7 @@
   <img src="https://komarev.com/ghpvc/?username=umarshahab&style=for-the-badge&color=1FAA59&label=PROFILE+VIEWS"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/marquee.svg" width="100%" alt="Python, JavaScript, Java, Kotlin, React, Django, Flask, Laravel, TensorFlow, PyTorch, Blender, Android"/>
+<img src="https://raw.githubusercontent.com/umarshahab/umarshahab/main/marquee.svg" width="100%" alt="Python, Rust, JavaScript, Java, Kotlin, React, Django, Flask, Laravel, TensorFlow, PyTorch, Blender, Android"/>
 
 </div>
 
@@ -33,12 +34,13 @@
 
 I'm an **Informatics Engineering student at Politeknik Caltex Riau**, interested in developing technology-driven solutions and exploring different areas of software development.
 
-My interests span across web development, backend engineering, artificial intelligence, machine learning, natural language processing, mobile development, and creative multimedia.
+My interests span across web development, backend engineering, systems programming, artificial intelligence, machine learning, natural language processing, mobile development, and creative multimedia.
 
 I enjoy experimenting with new technologies, building practical projects, and continuously improving my development skills.
 
 - Informatics Engineering Student at Politeknik Caltex Riau
 - Interested in Web Development and Backend Engineering
+- Exploring Systems Programming with Rust
 - Exploring Artificial Intelligence, Machine Learning, and NLP
 - Exploring Mobile Development with Kotlin and Java
 - Interested in UI/UX Design and Multimedia
@@ -56,7 +58,7 @@ I enjoy experimenting with new technologies, building practical projects, and co
 *Technologies and tools I work with and explore.*
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,java,kotlin,html,css,php,cs,react,vite,tailwind,django,flask,laravel,supabase,postgres,sklearn,tensorflow,pytorch,android,blender,vscode,git,github,postman&perline=13"/>
+  <img src="https://skillicons.dev/icons?i=python,rust,js,java,kotlin,html,css,php,cs,react,vite,tailwind,django,flask,laravel,supabase,postgres,sklearn,tensorflow,pytorch,android,blender,vscode,git,github,postman&perline=13"/>
 </p>
 
 <p>
@@ -128,6 +130,25 @@ An NLP-based marketplace review classification project that identifies fake and 
 </td>
 <td width="50%" align="center" valign="top">
 
+### DataForge
+
+A hybrid Python and Rust project exploring backend engineering, data processing, database integration, and machine learning capabilities.
+
+**Technologies**
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=ffffff"/>
+
+[**View Repository →**](https://github.com/umarshahab/dataforge-hybrid-engine)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="top">
+
 ### 3D Historical Animation
 
 An academic multimedia project exploring the diplomatic relationship between the Siak Sultanate and the Netherlands through 3D animation.
@@ -137,6 +158,19 @@ An academic multimedia project exploring the diplomatic relationship between the
 <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=ffffff"/>
 <img src="https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=capcut&logoColor=ffffff"/>
 <img src="https://img.shields.io/badge/Audacity-0000CC?style=flat-square&logo=audacity&logoColor=ffffff"/>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### Human Anatomy 3D
+
+An interactive 3D human anatomy learning platform focused on anatomical visualization, interactive organs, and educational experiences.
+
+**Technologies**
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=ffffff"/>
 
 </td>
 </tr>
@@ -187,6 +221,8 @@ REST API development
 Backend architecture
 
 Laravel and Django
+
+Rust and Systems Programming
 
 </td>
 <td width="50%" align="center" valign="top">
